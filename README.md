@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Save My Pet Gamedistribution
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Save%20My%20Pet%20Gamedistribu&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Save My Pet Gamedistribution Header Banner" />
+
+  <h1>🚀 Save My Pet Gamedistribution</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge" alt="Language: JavaScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/save-my-pet-gamedistribution"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Save My Pet Gamedistribution** delivers a fast, responsive, and cross-platform browser experience built with **JavaScript** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `JavaScript`
@@ -32,82 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Save My Pet Gamedistribution - Play Online for Free
-
-## Overview
-Play Save My Pet Gamedistribution online for free. Unblocked and available on all devices. Experience the best Save My Pet Gamedistribution gameplay now!
-
-### Game Details & Guide
-Save My Pet Gamedistribution
-
-
-
-Game Overview
-
-
-Save My Pet Gamedistribution is a browser-based game that challenges players to rescue their beloved pets from various online predators. The game's objective is simple: save as many pets as possible before they are devoured by the hungry animal.
-
-The gameplay involves clicking on animals in a grid-based interface, selecting them to be saved or attacked. Players must strategically click to save pets without triggering the predator's attacks. The game features multiple levels, each with increasing numbers of predators and pets to rescue.
-
-
-How to Play
-
-
-To play the game, follow these steps:
-• Click on an animal in the grid-based interface to select it.
-• Click the "Save" button to save the pet or click the "Attack" button to attack it.
-• The player must strategically click to avoid triggering attacks and rescue pets before they are devoured.
-
-
-Gameplay Controls
-
-• Mouse clicks: Select animals, Save, Attack
-• Browser navigation: Navigate between levels
-
-
-Tips and Tricks for Success
-
-
-Here are some tips and tricks to help players succeed in the game:
-• Start with easier levels and work your way up as you gain experience.
-• Focus on one type of animal at a time to improve clicking speed and accuracy.
-• Use the "Quick Save" feature to save multiple pets at once, making it easier to escape predators.
-• Practice makes perfect! The more you play, the better you'll become at navigating the grid-based interface.
-
-
-Why You Should Play It
-
-
-Save My Pet Gamedistribution is a fun and engaging game that offers many benefits:
-• Relief from stress: Playing the game can provide a much-needed break and help reduce stress.
-• Improved cognitive skills: The game requires strategic thinking, problem-solving, and decision-making, which can improve cognitive function.
-• Social interaction: Players can compete with friends to rescue pets and share tips and strategies online.
-
-
-Conclusion
-
-
-Save My Pet Gamedistribution is a unique and entertaining browser-based game that offers hours of fun and challenge. With its simple objective, intuitive controls, and addictive gameplay, it's easy to see why this game has gained popularity among gamers. Whether you're looking for a stress-relieving activity or a fun way to improve cognitive skills, Save My Pet Gamedistribution is definitely worth checking out!
-
-## Technical Specifications
-- **Technology**: Unity WebGL, HTML5
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
